@@ -2,6 +2,32 @@ import type { Banner } from "@/lib/types";
 
 export const banners: Banner[] = [
   {
+    id: "banner-free-2jam",
+    tag: "PROMO SPESIAL",
+    title: "Free Karaoke 2 Jam",
+    subtitle: "Setiap minimal pembelian makanan & minuman. Mulai 200rb.",
+    ctaLabel: "Lihat promo",
+    href: "/promos",
+    emoji: "🎤",
+    gradient: "from-[#7d1316] via-[#5a0d11] to-[#2a0407]",
+    image: "/banners/promo-free-karaoke-2jam.webp",
+    imageAlt:
+      "Poster promo Inul Vizta Semarang: free karaoke 2 jam setiap minimal pembelian makanan dan minuman.",
+  },
+  {
+    id: "banner-lifestyle",
+    tag: "INUL VIZTA SEMARANG",
+    title: "Lebih dari Sekadar Karaoke",
+    subtitle: "Nyanyi bareng, kumpul bareng, pasti makin seru.",
+    ctaLabel: "Booking sekarang",
+    href: "/booking",
+    emoji: "✨",
+    gradient: "from-[#2a0407] via-[#3d0a12] to-[#1a0206]",
+    image: "/banners/brand-lifestyle.webp",
+    imageAlt:
+      "Suasana ruang karaoke Inul Vizta Semarang dengan sofa merah dan layar besar.",
+  },
+  {
     id: "banner-weekday",
     tag: "PROMO WEEKDAY",
     title: "Diskon 20% di hari kerja",
@@ -9,27 +35,7 @@ export const banners: Banner[] = [
     ctaLabel: "Pakai promo",
     href: "/booking?promo=WEEKDAY20",
     emoji: "🎉",
-    gradient: "from-rose-600 via-rose-700 to-rose-950",
-  },
-  {
-    id: "banner-3jam",
-    tag: "PAKET HEMAT",
-    title: "Booking 3 jam, gratis 1 jam",
-    subtitle: "Berlaku untuk room Large dan VIP setiap hari.",
-    ctaLabel: "Pesan sekarang",
-    href: "/booking?promo=HEMAT50",
-    emoji: "⏱️",
-    gradient: "from-amber-500 via-orange-600 to-rose-900",
-  },
-  {
-    id: "banner-menu",
-    tag: "MENU BARU",
-    title: "Mocktail Sunset & Mini Pizza",
-    subtitle: "Camilan baru siap menemani sesi karaoke Anda.",
-    ctaLabel: "Lihat menu",
-    href: "/menu",
-    emoji: "🍹",
-    gradient: "from-sky-500 via-indigo-700 to-slate-950",
+    gradient: "from-[#b31217] via-[#8c1114] to-[#3a0608]",
   },
   {
     id: "banner-vvip",
@@ -39,6 +45,6 @@ export const banners: Banner[] = [
     ctaLabel: "Cek room VVIP",
     href: "/booking",
     emoji: "🥂",
-    gradient: "from-violet-600 via-purple-800 to-slate-950",
+    gradient: "from-[#901878] via-[#5d1250] to-[#1a0416]",
   },
 ];

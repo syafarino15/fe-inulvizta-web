@@ -11,9 +11,9 @@ export const rooms: RoomType[] = [
     facilities: ["2 Mic Wireless", "TV 42\"", "Sofa", "AC"],
     emoji: "🎤",
     theme: {
-      gradient: "from-slate-700/70 via-slate-800/60 to-slate-900/80",
-      accent: "text-slate-200",
-      ring: "ring-slate-500/40",
+      gradient: "from-[#3a1016]/85 via-[#240a0e]/75 to-[#140407]/90",
+      accent: "text-rose-100",
+      ring: "ring-white/15",
     },
   },
   {
@@ -26,9 +26,9 @@ export const rooms: RoomType[] = [
     facilities: ["2 Mic Wireless", "TV 50\"", "Sofa L", "AC", "Meja Tamu"],
     emoji: "🎶",
     theme: {
-      gradient: "from-sky-700/70 via-sky-900/60 to-slate-900/80",
-      accent: "text-sky-200",
-      ring: "ring-sky-500/40",
+      gradient: "from-[#7d1316]/85 via-[#4a0b0f]/75 to-[#1a0206]/90",
+      accent: "text-amber-100",
+      ring: "ring-amber-500/25",
     },
   },
   {
@@ -41,9 +41,9 @@ export const rooms: RoomType[] = [
     facilities: ["3 Mic Wireless", "TV 55\"", "Sofa L + Kursi", "AC", "Meja Panjang"],
     emoji: "🎧",
     theme: {
-      gradient: "from-emerald-700/70 via-emerald-900/60 to-slate-900/80",
-      accent: "text-emerald-200",
-      ring: "ring-emerald-500/40",
+      gradient: "from-[#8c1114]/85 via-[#5a0d11]/75 to-[#20050a]/90",
+      accent: "text-orange-100",
+      ring: "ring-orange-500/25",
     },
   },
   {
@@ -56,9 +56,9 @@ export const rooms: RoomType[] = [
     facilities: ["3 Mic Wireless", "Smart TV 65\"", "Sofa Premium", "Lighting Panggung", "AC", "Mini Bar"],
     emoji: "👑",
     theme: {
-      gradient: "from-rose-700/70 via-rose-900/60 to-slate-900/80",
-      accent: "text-rose-200",
-      ring: "ring-rose-500/40",
+      gradient: "from-[#901878]/85 via-[#5d1250]/75 to-[#1a0416]/90",
+      accent: "text-fuchsia-100",
+      ring: "ring-fuchsia-500/30",
     },
   },
   {
@@ -78,9 +78,9 @@ export const rooms: RoomType[] = [
     ],
     emoji: "🥂",
     theme: {
-      gradient: "from-amber-600/70 via-amber-800/60 to-slate-900/80",
-      accent: "text-amber-200",
-      ring: "ring-amber-500/40",
+      gradient: "from-[#f2a81b]/85 via-[#b31217]/70 to-[#2a0a05]/95",
+      accent: "text-yellow-100",
+      ring: "ring-gold/40",
     },
   },
 ];

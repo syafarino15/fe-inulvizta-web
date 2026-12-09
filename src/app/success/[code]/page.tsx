@@ -42,7 +42,7 @@ export default function SuccessPage() {
             action={
               <Link
                 href="/booking"
-                className="inline-flex h-11 items-center rounded-xl bg-gradient-to-r from-[#ff3d68] to-[#d61b44] px-5 text-sm font-semibold text-white"
+                className="brand-cta inline-flex h-11 items-center rounded-xl px-5 text-sm font-bold text-[#2a0a05]"
               >
                 Booking sekarang
               </Link>
@@ -81,7 +81,7 @@ export default function SuccessPage() {
         </Link>
         <Link
           href="/booking"
-          className="flex h-11 items-center justify-center rounded-xl bg-gradient-to-r from-[#ff3d68] to-[#d61b44] text-[13px] font-semibold text-white shadow-[0_12px_30px_-12px_rgba(225,29,72,0.9)]"
+          className="brand-cta flex h-11 items-center justify-center rounded-xl text-[13px] font-bold text-[#2a0a05] shadow-[0_12px_30px_-12px_rgba(242,168,27,0.85)]"
         >
           Booking Lagi
         </Link>

@@ -158,16 +158,16 @@ export default function MenuPage() {
 
       {count > 0 ? (
         <div className="fixed bottom-[calc(78px+env(safe-area-inset-bottom))] left-1/2 z-30 w-full max-w-[430px] -translate-x-1/2 px-5">
-          <Link
-            href="/booking"
-            className="flex items-center justify-between rounded-2xl bg-gradient-to-r from-[#ff3d68] to-[#c2183f] px-4 py-3 shadow-[0_16px_40px_-12px_rgba(225,29,72,0.9)] ring-1 ring-white/20"
-          >
-            <div>
-              <p className="text-[10px] text-white/70">{count} item dipilih</p>
-              <p className="text-sm font-bold text-white">{formatIDR(subtotal)}</p>
-            </div>
-            <span className="text-[12px] font-semibold text-white">Lihat booking →</span>
-          </Link>
+            <Link
+              href="/booking"
+              className="brand-cta flex items-center justify-between rounded-2xl px-4 py-3 shadow-[0_16px_40px_-12px_rgba(242,168,27,0.8)] ring-1 ring-white/25"
+            >
+              <div>
+                <p className="text-[10px] text-[#2a0a05]/70">{count} item dipilih</p>
+                <p className="text-sm font-bold text-[#2a0a05]">{formatIDR(subtotal)}</p>
+              </div>
+              <span className="text-[12px] font-semibold text-[#2a0a05]">Lihat booking →</span>
+            </Link>
         </div>
       ) : null}
     </div>

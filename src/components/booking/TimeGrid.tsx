@@ -62,7 +62,7 @@ export function TimeGrid({ date, durationHours, guests, selected, onSelect }: Ti
               className={cn(
                 "relative rounded-xl py-2.5 text-[13px] font-semibold ring-1 transition",
                 active
-                  ? "bg-gradient-to-b from-[#ff3d68] to-[#c2183f] text-white ring-white/20 shadow-[0_10px_24px_-14px_rgba(225,29,72,0.9)]"
+                  ? "brand-cta text-[#2a0a05] ring-white/20 shadow-[0_10px_24px_-14px_rgba(242,168,27,0.9)]"
                   : disabled
                     ? "bg-white/[0.02] text-white/25 ring-white/5"
                     : "bg-surface text-zinc-200 ring-white/10 hover:bg-surface-2",

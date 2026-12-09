@@ -16,7 +16,7 @@ export function Stepper({ step }: { step: 1 | 2 | 3 | 4 }) {
                 className={cn(
                   "h-1 rounded-full transition-colors",
                   active
-                    ? "bg-gradient-to-r from-[#ff3d68] to-[#d61b44]"
+                    ? "brand-cta"
                     : done
                       ? "bg-primary/50"
                       : "bg-white/10",

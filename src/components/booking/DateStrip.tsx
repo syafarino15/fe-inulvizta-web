@@ -35,14 +35,14 @@ export function DateStrip({ selected, onSelect }: DateStripProps) {
             className={cn(
               "flex w-[60px] shrink-0 flex-col items-center rounded-xl px-1.5 py-2.5 ring-1 transition",
               isSelected
-                ? "bg-gradient-to-b from-[#ff3d68] to-[#c2183f] text-white ring-white/20 shadow-[0_10px_24px_-14px_rgba(225,29,72,0.9)]"
+                ? "brand-cta text-[#2a0a05] ring-white/20 shadow-[0_10px_24px_-14px_rgba(242,168,27,0.9)]"
                 : "bg-surface text-zinc-300 ring-white/10 hover:bg-surface-2",
             )}
           >
             <span
               className={cn(
                 "text-[8px] font-semibold uppercase tracking-wide",
-                isSelected ? "text-white/80" : "text-muted",
+                isSelected ? "text-[#2a0a05]/75" : "text-muted",
               )}
             >
               {isToday ? "Hari ini" : DAY_SHORT[date.getDay()]}
@@ -51,7 +51,7 @@ export function DateStrip({ selected, onSelect }: DateStripProps) {
             <span
               className={cn(
                 "text-[9px]",
-                isSelected ? "text-white/70" : "text-muted/80",
+                isSelected ? "text-[#2a0a05]/65" : "text-muted/80",
               )}
             >
               {MONTH_SHORT[date.getMonth()]}

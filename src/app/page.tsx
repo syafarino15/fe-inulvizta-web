@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Bell, ChevronDown, Gift, Mic2, UtensilsCrossed } from "lucide-react";
 
@@ -27,8 +28,7 @@ const quickActions = [
     description: "Pilih room",
     icon: Mic2,
     iconClass: "bg-primary/15 text-primary-soft",
-  },
-  {
+  },  {
     href: "/promos",
     label: "Promo",
     description: "Diskon spesial",
@@ -49,8 +49,15 @@ export default function HomePage() {
     <div className="pb-28">
       <header className="flex items-center justify-between px-5 pb-1 pt-[calc(18px+env(safe-area-inset-top))]">
         <div className="flex items-center gap-3">
-          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-[#ff3d68] to-[#8a0f2e] text-white shadow-[0_10px_24px_-10px_rgba(225,29,72,0.9)]">
-            <Mic2 className="h-6 w-6" />
+          <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-xl bg-[#1b0508] ring-1 ring-white/10">
+            <Image
+              src="/brand/logo-inulvizta-semarang.png"
+              alt="Logo Inul Vizta Semarang"
+              width={44}
+              height={44}
+              className="h-full w-full object-contain p-0.5"
+              priority
+            />
           </span>
           <div>
             <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-muted">

@@ -75,6 +75,8 @@ export interface Banner {
   href: string;
   emoji: string;
   gradient: string;
+  image?: string;
+  imageAlt?: string;
 }
 
 export interface Promo {

@@ -30,7 +30,7 @@ export function BottomNav() {
 
         <div className="flex justify-center">
           <Link href="/booking" className="group -mt-7 flex flex-col items-center gap-1">
-            <span className="grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-[#ff3d68] to-[#b3123f] text-white shadow-[0_10px_30px_-8px_rgba(225,29,72,0.9)] ring-4 ring-bg transition group-active:scale-95">
+            <span className="brand-cta grid h-14 w-14 place-items-center rounded-full text-[#2a0a05] shadow-[0_10px_30px_-8px_rgba(242,168,27,0.85)] ring-4 ring-bg transition group-active:scale-95">
               <Mic2 className="h-6 w-6" />
             </span>
             <span className="text-[10px] font-semibold text-primary-soft">Booking</span>

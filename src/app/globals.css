@@ -1,14 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #08080b;
-  --color-surface: #121217;
-  --color-surface-2: #1a1a22;
-  --color-line: #26262e;
-  --color-primary: #e11d48;
-  --color-primary-soft: #ff4d73;
-  --color-gold: #f5c542;
-  --color-muted: #9a9aa6;
+  --color-bg: #0a0406;
+  --color-surface: #170b0e;
+  --color-surface-2: #211015;
+  --color-line: #301a20;
+  --color-primary: #f2a81b;
+  --color-primary-soft: #ffc93c;
+  --color-gold: #ffd400;
+  --color-accent: #901878;
+  --color-crimson: #b31217;
+  --color-ink: #2a0a05;
+  --color-muted: #a8959b;
   --color-success: #34d399;
   --color-warning: #fbbf24;
   --color-danger: #fb7185;
@@ -26,14 +29,15 @@
   body {
     margin: 0;
     min-height: 100dvh;
-    background-color: #050507;
-    color: #f4f4f5;
+    background-color: #070203;
+    color: #f7f2f3;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     background-image:
-      radial-gradient(55% 35% at 50% -5%, rgba(225, 29, 72, 0.18), transparent 70%),
-      radial-gradient(40% 30% at 95% 105%, rgba(245, 197, 66, 0.08), transparent 70%);
+      radial-gradient(58% 38% at 50% -8%, rgba(179, 18, 23, 0.5), transparent 72%),
+      radial-gradient(42% 32% at 96% 104%, rgba(144, 24, 120, 0.26), transparent 70%),
+      radial-gradient(38% 28% at 0% 88%, rgba(242, 168, 27, 0.12), transparent 70%);
     background-attachment: fixed;
   }
 
@@ -54,7 +58,7 @@
   }
 
   ::selection {
-    background: rgba(225, 29, 72, 0.45);
+    background: rgba(242, 168, 27, 0.4);
     color: #fff;
   }
 }
@@ -93,11 +97,20 @@
     background: linear-gradient(
       90deg,
       rgba(255, 255, 255, 0.04) 25%,
-      rgba(255, 255, 255, 0.09) 37%,
+      rgba(255, 201, 60, 0.1) 37%,
       rgba(255, 255, 255, 0.04) 63%
     );
     background-size: 200% 100%;
     animation: shimmer 1.4s infinite;
+  }
+
+  /* CTA khas brand: emas ke oranye */
+  .brand-cta {
+    background-image: linear-gradient(100deg, #ffd400 0%, #f7b01a 46%, #ef7d10 100%);
+  }
+
+  .brand-ring {
+    box-shadow: 0 12px 30px -12px rgba(242, 168, 27, 0.85);
   }
 }
 

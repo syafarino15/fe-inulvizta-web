@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { Copy, HelpCircle, Info, LogIn, MapPin, Shield, Ticket } from "lucide-react";
 
@@ -53,14 +54,20 @@ export default function ProfilePage() {
       </header>
 
       <div className="px-5">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#2a0710] via-[#180a10] to-[#0c0c10] p-5 ring-1 ring-white/10">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#7d1316] via-[#3d0a12] to-[#1a0206] p-5 ring-1 ring-white/10">
           <span className="pointer-events-none absolute -right-6 -top-10 text-[110px] opacity-10">
             🎤
           </span>
 
           <div className="relative flex items-center gap-3">
-            <span className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-[#ff3d68] to-[#8a0f2e] text-2xl shadow-lg ring-1 ring-white/20">
-              🎙️
+            <span className="grid h-14 w-14 place-items-center overflow-hidden rounded-2xl bg-[#1b0508] ring-1 ring-white/15">
+              <Image
+                src="/brand/logo-inulvizta-semarang.png"
+                alt="Logo Inul Vizta Semarang"
+                width={56}
+                height={56}
+                className="h-full w-full object-contain p-1"
+              />
             </span>
             <div className="min-w-0 flex-1">
               <p className="text-[15px] font-bold text-white">Tamu InulVista</p>

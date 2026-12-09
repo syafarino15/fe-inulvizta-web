@@ -21,7 +21,7 @@ export const promos: Promo[] = [
       "Tidak dapat digabung dengan promo lain.",
     ],
     emoji: "🌤️",
-    gradient: "from-rose-600 via-rose-700 to-rose-900",
+    gradient: "from-[#b31217] via-[#8c1114] to-[#3a0608]",
   },
   {
     id: "promo-hemat",
@@ -38,7 +38,7 @@ export const promos: Promo[] = [
       "Satu kode untuk satu transaksi.",
     ],
     emoji: "💸",
-    gradient: "from-amber-500 via-amber-600 to-amber-800",
+    gradient: "from-[#b35a05] via-[#7d3a03] to-[#3a1a01]",
   },
   {
     id: "promo-baru",
@@ -57,7 +57,7 @@ export const promos: Promo[] = [
       "Tidak dapat digabung dengan promo lain.",
     ],
     emoji: "🎁",
-    gradient: "from-sky-500 via-sky-700 to-sky-900",
+    gradient: "from-[#901878] via-[#6b1259] to-[#2a041f]",
   },
   {
     id: "promo-vvip",
@@ -76,7 +76,7 @@ export const promos: Promo[] = [
       "Bergantung ketersediaan room VVIP.",
     ],
     emoji: "🥂",
-    gradient: "from-violet-600 via-violet-800 to-slate-900",
+    gradient: "from-[#9a5f05] via-[#6b3f03] to-[#2a1701]",
   },
 ];
 

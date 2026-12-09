@@ -10,12 +10,12 @@ type ButtonSize = "sm" | "md" | "lg";
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-gradient-to-r from-[#ff3d68] to-[#d61b44] text-white shadow-[0_12px_30px_-12px_rgba(225,29,72,0.9)] hover:brightness-110",
+    "brand-cta brand-ring text-[#2a0a05] hover:brightness-105",
   secondary: "bg-surface-2 text-white ring-1 ring-white/10 hover:bg-[#22222c]",
   ghost: "text-zinc-300 hover:bg-white/5",
   outline: "border border-white/15 text-white hover:bg-white/5",
   danger: "bg-danger/10 text-danger ring-1 ring-danger/30 hover:bg-danger/20",
-  gold: "bg-gradient-to-r from-[#f5c542] to-[#d9a21b] text-black shadow-[0_12px_30px_-12px_rgba(245,197,66,0.7)] hover:brightness-105",
+  gold: "bg-gradient-to-r from-[#ffd400] to-[#ef7d10] text-[#2a0a05] shadow-[0_12px_30px_-12px_rgba(242,168,27,0.8)] hover:brightness-105",
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

@@ -16,7 +16,7 @@ export function BookingTicket({ booking }: { booking: Booking }) {
 
   return (
     <article className="overflow-hidden rounded-3xl bg-surface ring-1 ring-white/10">
-      <div className="flex items-start justify-between gap-3 bg-gradient-to-r from-[#25070f] via-[#17060b] to-[#0d0407] p-5">
+      <div className="flex items-start justify-between gap-3 bg-gradient-to-r from-[#5a0d11] via-[#3a0608] to-[#1a0206] p-5">
         <div>
           <p className="text-[10px] uppercase tracking-[0.18em] text-white/50">Kode Booking</p>
           <p className="mt-1 font-mono text-lg font-bold tracking-wider text-white">

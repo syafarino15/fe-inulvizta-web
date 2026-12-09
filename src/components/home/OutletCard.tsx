@@ -6,8 +6,8 @@ import { formatIDR } from "@/lib/format";
 export function OutletCard() {
   return (
     <div className="overflow-hidden rounded-2xl bg-surface ring-1 ring-white/10">
-      <div className="relative h-24 bg-[linear-gradient(135deg,#2a0710_0%,#170609_55%,#0c0c10_100%)]">
-        <div className="absolute inset-0 opacity-40 [background-image:radial-gradient(circle_at_20%_130%,rgba(225,29,72,0.55),transparent_55%),radial-gradient(circle_at_85%_-20%,rgba(245,197,66,0.35),transparent_45%)]" />
+      <div className="relative h-24 bg-[linear-gradient(135deg,#7d1316_0%,#4a0b0f_58%,#1a0206_100%)]">
+        <div className="absolute inset-0 opacity-50 [background-image:radial-gradient(circle_at_18%_135%,rgba(179,18,23,0.75),transparent_58%),radial-gradient(circle_at_88%_-25%,rgba(255,212,0,0.35),transparent_48%)]" />
         <div className="absolute bottom-3 left-4 flex items-center gap-2 text-white">
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-black/30 text-lg ring-1 ring-white/15">
             🎤

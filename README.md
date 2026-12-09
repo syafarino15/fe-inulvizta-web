@@ -53,6 +53,8 @@ Promo juga bisa dibuka dari banner (`/booking?promo=WEEKDAY20`) atau dari halama
 ## Yang Sudah Ada
 
 - Home dengan banner carousel, quick action, promo, room, menu, info outlet.
+- Banner promo memakai poster resmi Inul Vizta Semarang (Free Karaoke 2 Jam & brand lifestyle).
+- Warna UI mengikuti brand: merah marun, emas/oranye, dan aksen ungu.
 - Booking wizard 4 langkah dengan state persist (refresh tidak kehilangan draft).
 - Ketersediaan room deterministik (slot prime-time bisa penuh).
 - Voucher dengan validasi min. transaksi, hari berlaku, dan masa berlaku.
@@ -60,6 +62,19 @@ Promo juga bisa dibuka dari banner (`/booking?promo=WEEKDAY20`) atau dari halama
 - E-ticket dengan QR, daftar pesanan (akan datang / riwayat / dibatalkan), pembatalan demo.
 - Profil member statis, voucher, FAQ, dan info outlet.
 - Unit test untuk pricing, promo, availability, booking code, dan validasi customer.
+
+## Aset Brand
+
+```text
+public/
+  brand/logo-inulvizta-semarang.png   # logo di-upscale 4x + background transparan
+  banners/promo-free-karaoke-2jam.webp
+  banners/brand-lifestyle.webp
+src/app/icon.png                      # app icon dari logo + latar marun
+```
+
+Logo sumber 225×225 di-upscale dengan Lanczos ke resolusi lebih tinggi dan latar hitamnya
+dihapus. Banner poster dioptimasi ke WebP. Ganti file di folder di atas untuk memperbarui aset.
 
 ## Struktur Singkat
 
